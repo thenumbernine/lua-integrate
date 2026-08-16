@@ -3,6 +3,8 @@
 --------------------------------------------
 
 name = "integrate"
+git = "https://github.com/thenumbernine/lua-integrate"
+
 files = {
 	"README.md",
 	"adaptlob.lua",
